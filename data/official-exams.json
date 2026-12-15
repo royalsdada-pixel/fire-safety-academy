@@ -1,0 +1,35 @@
+{
+  "examYear": 115,
+  "examName": "115年專門職業及技術人員高等考試大地工程技師考試分階段考試、驗船師、第一次食品技師、高等暨普通考試消防設備人員等考試",
+  "authority": "考選部",
+  "source": "考選部考畢試題查詢平台",
+  "sourceUrl": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=115050&y=2026",
+  "papers": [
+    {
+      "subject": "火災學概要",
+      "code": "40210",
+      "paperUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=402&code=115050&q=1&s=0807&t=Q",
+      "verified": true
+    },
+    {
+      "subject": "消防法規概要",
+      "code": "40220",
+      "paperUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=402&code=115050&q=1&s=0808&t=Q",
+      "verified": true
+    },
+    {
+      "subject": "警報與避難系統消防安全設備概要",
+      "code": "40230",
+      "paperUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=402&code=115050&q=1&s=0809&t=Q",
+      "verified": true
+    },
+    {
+      "subject": "水與化學系統消防安全設備概要",
+      "code": "40240",
+      "paperUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=402&code=115050&q=1&s=0810&t=Q",
+      "verified": true
+    }
+  ],
+  "answerCorrectionUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115050&t=A",
+  "note": "以上連結指向考選部公布的原始試題檔；請在逐題核對原卷及官方答案／更正答案後才將題目匯入內建題庫。題目原文及數值不得由摘要推測。"
+}

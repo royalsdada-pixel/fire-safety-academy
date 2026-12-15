@@ -25,3 +25,15 @@ Workflow 位於 `.github/workflows/pages.yml`，推送到 main 後會嘗試部�
 
 
 Pages deployment workflow is enabled via GitHub Actions.
+
+
+## Learning content expansion (initial stage)
+- `data/curriculum.json`: four-subject map aligned to the Ministry of Examination syllabus.
+- `data/question-bank.json`: staged original practice questions with source metadata, including multiple choice, fill-in recall and essay rubrics.
+- `data/law-sources.json`: official legal source register with revision/effective-date notes and freshness warnings.
+- `learn.html`: progressive study center.
+- `mock.html`: mixed-subject practice mode (currently limited to the initial practice bank; not a full official-format mock exam).
+- `laws.html`: legal source/version center.
+- `docs/CONTENT_GOVERNANCE.md`: content provenance and anti-fabrication rules.
+
+Official basis: Ministry of Examination syllabus and past-exam platform; Ministry of Justice Laws & Regulations Database; National Fire Agency announcements. All current sample questions are explicitly marked as original practice, not official past questions.

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14243a"><title>帳號與雲端同步｜消防設備士學院</title>
+<style>
+:root{--bg:#0b1220;--p:#142238;--line:#2d405b;--t:#edf3fb;--m:#a8b8cb;--g:#e6b85c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif}.wrap{max-width:560px;margin:auto;padding:24px 16px}.card{background:var(--p);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px}input{width:100%;padding:12px;margin:7px 0 14px;border-radius:10px;border:1px solid var(--line);background:#0b1728;color:var(--t);font:inherit}button{border:0;border-radius:11px;padding:11px 15px;background:var(--g);color:#172337;font:inherit;font-weight:700;cursor:pointer;margin:4px 6px 4px 0}.secondary{background:#203753;color:var(--t);border:1px solid var(--line)}.muted{color:var(--m)}#status{white-space:pre-wrap;background:#203753;padding:12px;border-radius:10px;margin-top:12px}a{color:var(--g)}
+</style></head><body><main class="wrap"><a href="./index.html">← 回學院首頁</a><h1>帳號與雲端同步</h1><p class="muted">登入後可將目前裝置已完成的單元進度同步至雲端。首次使用請先註冊帳號。</p>
+<section class="card"><h2>註冊／登入</h2><label for="email">電子郵件</label><input id="email" type="email" autocomplete="email" placeholder="name@example.com"><label for="password">密碼</label><input id="password" type="password" autocomplete="current-password" placeholder="至少 6 個字元">
+<button id="signup">建立帳號</button><button id="signin" class="secondary">登入</button><button id="signout" class="secondary">登出</button><div id="status">正在連線…</div></section>
+<section class="card"><h2>同步目前裝置進度</h2><p class="muted">會把首頁舊版本機紀錄中的已完成單元與統計摘要寫入你的帳號。此階段不會把舊版答題歷程或錯題文字轉成正式答題紀錄。</p><button id="sync">同步進度到雲端</button></section>
+<script type="module">
+import { supabase, syncLegacyProgress } from "./cloud-sync.js";
+const $=id=>document.getElementById(id), status=$("status");
+function say(s){status.textContent=s}
+async function refresh(){const {data:{user},error}=await supabase.auth.getUser();if(error){say("連線狀態："+error.message);return}say(user?"已登入："+user.email+"\n可以同步目前裝置的學習進度。":"尚未登入。請輸入電子郵件與密碼。")}
+$("signup").onclick=async()=>{say("正在建立帳號…");const {data,error}=await supabase.auth.signUp({email:$("email").value.trim(),password:$("password").value});say(error?"註冊失敗："+error.message:(data.session?"註冊成功，已登入。":"註冊申請已送出，請查看信箱完成驗證，再回來登入。"));await refresh()};
+$("signin").onclick=async()=>{say("正在登入…");const {error}=await supabase.auth.signInWithPassword({email:$("email").value.trim(),password:$("password").value});say(error?"登入失敗："+error.message:"登入成功！");await refresh()};
+$("signout").onclick=async()=>{const {error}=await supabase.auth.signOut();say(error?"登出失敗："+error.message:"已登出。")};
+$("sync").onclick=async()=>{try{say("同步中…");const r=await syncLegacyProgress();say("同步成功！\n已同步完成單元："+r.completed+"\n帳號："+r.user)}catch(e){say("同步失敗："+e.message)}};
+supabase.auth.onAuthStateChange(()=>refresh());refresh();
+</script></main></body></html>

@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-15",
+  "freshnessPolicy": "不得只依快取或舊版題庫判定現行法。每次考前重新查核官方來源與施行日期。若官方資料整編截止日早於查核日，標示可能存在更新落差，並比對主管機關最新發布資訊。",
+  "sources": [
+    {
+      "law": "消防法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001",
+      "revisionDateROC": "113年11月29日",
+      "verified": "全國法規資料庫頁面",
+      "notes": "法規全文與沿革，以官方頁面為準。"
+    },
+    {
+      "law": "消防法施行細則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120002",
+      "revisionDateROC": "113年01月22日",
+      "verified": "全國法規資料庫搜尋結果",
+      "notes": "需逐條確認修正與施行狀態。"
+    },
+    {
+      "law": "各類場所消防安全設備設置標準",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120029",
+      "revisionDateROC": "113年04月24日",
+      "verified": "全國法規資料庫搜尋結果",
+      "notes": "設備設置核心法規；數值題必須附條次及版本。"
+    },
+    {
+      "law": "消防安全設備檢修及申報辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120054",
+      "revisionDateROC": "115年02月25日",
+      "verified": "全文頁面已檢視",
+      "effectiveNotes": "第七條附表三自115年09月01日施行；其餘該次修正條文自發布日施行。",
+      "notes": "須區分修正發布日與各條文實際施行日。"
+    },
+    {
+      "law": "消防設備人員法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120068",
+      "revisionDateROC": "112年06月21日",
+      "verified": "全國法規資料庫搜尋結果",
+      "notes": "須逐條確認沿革與現行效力。"
+    },
+    {
+      "law": "消防安全設備設計監造測試及檢修作業辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120075",
+      "revisionDateROC": "112年12月22日",
+      "verified": "全國法規資料庫搜尋結果",
+      "notes": "須逐條確認沿革與現行效力。"
+    }
+  ],
+  "officialExam": {
+    "name": "考選部考畢試題查詢平台",
+    "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx",
+    "notes": "正式歷屆試題應以考選部公布之原始試題 PDF 與答案／更正答案為準；未核對原卷前不得自行標記為官方題。"
+  },
+  "importantDataCutoff": {
+    "source": "全國法規資料庫頁面頁尾",
+    "dateROC": "115年07月24日",
+    "note": "本次檢視頁面顯示法規整編資料截止日為115年07月24日；因本次查核日期為115年12月15日，必須再比對主管機關此後發布的法規命令，不能僅憑該資料庫頁面宣稱已涵蓋當日所有最新公告。"
+  }
+}

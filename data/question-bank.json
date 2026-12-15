@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-15-section-mapping-1",
+  "version": "2026-12-15-section-mapping-2",
   "policy": "本檔內標示 original_practice 的題目為自編教學練習，不是官方歷屆試題。官方歷屆試題須連結考選部原始 PDF，逐題核對後另行標示 official_past_exam。",
   "items": [
     {
@@ -142,7 +142,7 @@
         "document": "考選部消防設備士考試命題大綱",
         "url": "https://wwwc.moex.gov.tw/main/content/wHandMenuFile.ashx?file_id=2070"
       },
-      "section_key": "0"
+      "section_key": null
     },
     {
       "id": "alarm-001",
@@ -162,7 +162,7 @@
         "document": "考選部消防設備士考試命題大綱",
         "url": "https://wwwc.moex.gov.tw/main/content/wHandMenuFile.ashx?file_id=2070"
       },
-      "section_key": "0"
+      "section_key": null
     }
   ]
 }

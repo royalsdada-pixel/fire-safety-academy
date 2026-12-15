@@ -37,3 +37,12 @@ Pages deployment workflow is enabled via GitHub Actions.
 - `docs/CONTENT_GOVERNANCE.md`: content provenance and anti-fabrication rules.
 
 Official basis: Ministry of Examination syllabus and past-exam platform; Ministry of Justice Laws & Regulations Database; National Fire Agency announcements. All current sample questions are explicitly marked as original practice, not official past questions.
+
+
+## Supabase cloud account (initial connection)
+- Project: `fire-safety-academy` (Tokyo region)
+- Browser client uses the public publishable key only; never place a service-role key in this repository.
+- `cloud-sync.js` provides the browser client and first-stage import of legacy completed-unit progress.
+- `account.html` provides email/password sign-up, sign-in, sign-out, and manual progress sync.
+- The first migration created profiles, user preferences, learning progress, answer attempts, bookmarks, flashcards, mistake book, study sessions, content versions, and law source snapshots with RLS policies.
+- Initial legacy sync is intentionally limited to completed units and a summary snapshot. It does not fabricate historical answer attempts or mark old mistake text as verified question records.

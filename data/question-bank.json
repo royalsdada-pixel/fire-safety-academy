@@ -1,0 +1,160 @@
+{
+  "version": "2026-12-15-initial",
+  "policy": "本檔內標示 original_practice 的題目為自編教學練習，不是官方歷屆試題。官方歷屆試題須連結考選部原始 PDF，逐題核對後另行標示 official_past_exam。",
+  "items": [
+    {
+      "id": "law-001",
+      "subject": "law",
+      "type": "multiple_choice",
+      "level": 1,
+      "origin": "original_practice",
+      "question": "依消防法第六條，對其實際支配管理之場所，負有設置並維護消防安全設備義務者為何？",
+      "options": [
+        "場所管理權人",
+        "消防設備士公會",
+        "建築師公會",
+        "設備製造商"
+      ],
+      "answer": 0,
+      "explanation": "消防法第六條第一項明定，本法所定各類場所之管理權人對其實際支配管理之場所，應設置並維護其消防安全設備。",
+      "source": {
+        "law": "消防法",
+        "article": "第六條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001",
+        "revisionDateROC": "113年11月29日"
+      }
+    },
+    {
+      "id": "law-002",
+      "subject": "law",
+      "type": "fill_blank",
+      "level": 2,
+      "origin": "original_practice",
+      "question": "消防安全設備之設計、監造應由＿＿＿＿為之；其測試、檢修應由消防設備師或消防設備士為之。",
+      "acceptedAnswers": [
+        "消防設備師"
+      ],
+      "explanation": "依消防法第七條第一項。作答時需留意設計、監造與測試、檢修之法定分工。",
+      "source": {
+        "law": "消防法",
+        "article": "第七條第一項",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001",
+        "revisionDateROC": "113年11月29日"
+      }
+    },
+    {
+      "id": "law-003",
+      "subject": "law",
+      "type": "fill_blank",
+      "level": 1,
+      "origin": "original_practice",
+      "question": "消防安全設備檢修方式分為外觀檢查、性能檢查及＿＿＿＿。",
+      "acceptedAnswers": [
+        "綜合檢查"
+      ],
+      "explanation": "依消防安全設備檢修及申報辦法第三條。",
+      "source": {
+        "law": "消防安全設備檢修及申報辦法",
+        "article": "第三條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120054",
+        "revisionDateROC": "115年02月25日"
+      }
+    },
+    {
+      "id": "law-004",
+      "subject": "law",
+      "type": "essay",
+      "level": 3,
+      "origin": "original_practice",
+      "question": "請依消防法第六條及第七條，說明場所管理權人與消防設備人員在消防安全設備設置、維護、設計、監造、測試及檢修上的責任分工。",
+      "rubric": [
+        "指出管理權人對其實際支配管理場所之設置及維護義務",
+        "區分設計、監造與測試、檢修之法定人員",
+        "引用正確法條與項次",
+        "避免擴張法條未規定之責任"
+      ],
+      "modelAnswer": "作答應以消防法第六條第一項及第七條第一項為依據，先說明場所管理權人之設置、維護義務，再分別說明消防設備師負責設計、監造，消防設備師或消防設備士負責測試、檢修。正式作答仍應核對當次考試適用之現行條文。",
+      "source": {
+        "law": "消防法",
+        "articles": [
+          "第六條第一項",
+          "第七條第一項"
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001",
+        "revisionDateROC": "113年11月29日"
+      }
+    },
+    {
+      "id": "fire-001",
+      "subject": "fire",
+      "type": "fill_blank",
+      "level": 1,
+      "origin": "original_practice",
+      "question": "考選部命題大綱所列熱傳理論包含熱傳導、對流及＿＿＿＿。",
+      "acceptedAnswers": [
+        "輻射"
+      ],
+      "explanation": "這是考選部消防設備士火災學概要命題大綱列示的三種熱傳方式。",
+      "source": {
+        "document": "消防設備士考試各應試專業科目命題大綱",
+        "url": "https://wwwc.moex.gov.tw/main/content/wHandMenuFile.ashx?file_id=2070"
+      }
+    },
+    {
+      "id": "fire-002",
+      "subject": "fire",
+      "type": "essay",
+      "level": 2,
+      "origin": "original_practice",
+      "question": "比較熱傳導、熱對流與熱輻射的傳熱機制，並各舉一個火災情境說明其影響。",
+      "rubric": [
+        "正確說明三種熱傳方式的物理機制",
+        "案例與機制對應正確",
+        "說明對火勢延燒或人員避難的影響"
+      ],
+      "modelAnswer": "答案應分別說明：熱傳導透過物質接觸傳遞能量；熱對流藉流體運動傳遞熱量；熱輻射以電磁波方式傳遞能量，不以介質接觸為必要。再以建築構件受熱、熱煙氣流動及輻射熱引燃鄰近可燃物等情境說明。",
+      "source": {
+        "document": "考選部消防設備士考試命題大綱",
+        "url": "https://wwwc.moex.gov.tw/main/content/wHandMenuFile.ashx?file_id=2070"
+      }
+    },
+    {
+      "id": "water-001",
+      "subject": "water",
+      "type": "essay",
+      "level": 1,
+      "origin": "original_practice",
+      "question": "依考選部命題大綱，水與化學系統消防安全設備概要的學習範圍包含哪些主要能力面向？",
+      "rubric": [
+        "設備設置標準與相關法令",
+        "設備構造與機能",
+        "設備竣工測試及審勘",
+        "設備檢修要領與檢測儀器操作"
+      ],
+      "modelAnswer": "依考選部命題大綱，主要包含設備設置標準（含相關法令規定及解釋令）、設備構造與機能、設備竣工測試（含審勘作業規定）、設備檢修要領（含設備機能檢修及檢測儀器操作使用）。",
+      "source": {
+        "document": "考選部消防設備士考試命題大綱",
+        "url": "https://wwwc.moex.gov.tw/main/content/wHandMenuFile.ashx?file_id=2070"
+      }
+    },
+    {
+      "id": "alarm-001",
+      "subject": "alarm",
+      "type": "essay",
+      "level": 1,
+      "origin": "original_practice",
+      "question": "依考選部命題大綱，警報與避難系統消防安全設備概要的學習範圍包含哪些主要能力面向？",
+      "rubric": [
+        "設備設置標準與相關法令",
+        "設備構造與機能",
+        "設備竣工測試及審勘",
+        "設備檢修要領與檢測儀器操作"
+      ],
+      "modelAnswer": "依考選部命題大綱，主要包含設備設置標準（含相關法令規定及解釋令）、設備構造與機能、設備竣工測試（含審勘作業規定）、設備檢修要領（含設備機能檢修及檢測儀器操作使用）。",
+      "source": {
+        "document": "考選部消防設備士考試命題大綱",
+        "url": "https://wwwc.moex.gov.tw/main/content/wHandMenuFile.ashx?file_id=2070"
+      }
+    }
+  ]
+}

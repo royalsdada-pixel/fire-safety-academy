@@ -22,3 +22,6 @@ Workflow 位於 `.github/workflows/pages.yml`，推送到 main 後會嘗試部�
 
 ## 安全
 未來串接 Supabase 時，僅使用 anon/publishable key 並設定正確 RLS；service_role key 不可放在前端。
+
+
+Pages deployment workflow is enabled via GitHub Actions.

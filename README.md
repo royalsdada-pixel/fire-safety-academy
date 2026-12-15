@@ -18,7 +18,7 @@ Workflow 位於 `.github/workflows/pages.yml`，推送到 main 後會嘗試部�
 ## 重要限制
 這是可操作 MVP，不是完整官方教材或完整歷屆題庫。題目目前只有少量示範題，課程單元是備考架構；正式內容須依當年度考選部命題大綱及現行法規逐章校訂。示範題不可視為官方考題。
 
-學習紀錄目前儲存在使用者目前瀏覽器 localStorage，不會自動跨裝置同步。請定期匯出 JSON 備份。Supabase 帳號登入、雲端同步及 AI 申論批改尚未接入。
+循序學習頁在登入後會將章節進度與答題紀錄寫入 Supabase；未登入時保存在目前瀏覽器。模擬練習頁會保存逐題作答、錯題狀態與本次練習摘要，登入時寫入 answer_attempts、mistake_book、study_sessions，未登入時保存於 localStorage。雲端與本機資料尚未完成自動合併及跨裝置衝突處理。申論目前僅保存文字並提供自我檢核要點，沒有 AI 評分。
 
 ## 安全
 未來串接 Supabase 時，僅使用 anon/publishable key 並設定正確 RLS；service_role key 不可放在前端。
@@ -32,7 +32,7 @@ Pages deployment workflow is enabled via GitHub Actions.
 - `data/question-bank.json`: staged original practice questions with source metadata, including multiple choice, fill-in recall and essay rubrics.
 - `data/law-sources.json`: official legal source register with revision/effective-date notes and freshness warnings.
 - `learn.html`: progressive study center.
-- `mock.html`: mixed-subject practice mode (currently limited to the initial practice bank; not a full official-format mock exam).
+- `mock.html`: mixed-subject practice mode with local/cloud answer history, mistake tracking, and study-session summaries (still limited to the initial practice bank; not a full official-format mock exam).
 - `laws.html`: legal source/version center.
 - `docs/CONTENT_GOVERNANCE.md`: content provenance and anti-fabrication rules.
 
@@ -46,3 +46,11 @@ Official basis: Ministry of Examination syllabus and past-exam platform; Ministr
 - `account.html` provides email/password sign-up, sign-in, sign-out, and manual progress sync.
 - The first migration created profiles, user preferences, learning progress, answer attempts, bookmarks, flashcards, mistake book, study sessions, content versions, and law source snapshots with RLS policies.
 - Initial legacy sync is intentionally limited to completed units and a summary snapshot. It does not fabricate historical answer attempts or mark old mistake text as verified question records.
+
+
+## Current practice data status
+- Every current sample question is self-authored and marked as `original_practice`; none is represented as an official past-exam item.
+- Questions now carry explicit `section_key` metadata. A section without mapped questions remains empty rather than borrowing unrelated subject questions.
+- The initial bank is intentionally small (8 items). It is a workflow test set, not sufficient for exam preparation or score prediction.
+- On successful authenticated use, mock practice writes individual attempts to `answer_attempts`, incorrect/correct status to `mistake_book`, and a session summary to `study_sessions`. Anonymous use stores equivalent lightweight records locally.
+- Browser-to-cloud migration/merge, account email-confirmation end-to-end testing, and real-user RLS write verification remain pending.

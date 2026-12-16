@@ -54,3 +54,10 @@ Official basis: Ministry of Examination syllabus and past-exam platform; Ministr
 - The initial bank is intentionally small (8 items). It is a workflow test set, not sufficient for exam preparation or score prediction.
 - On successful authenticated use, mock practice writes individual attempts to `answer_attempts`, incorrect/correct status to `mistake_book`, and a session summary to `study_sessions`. Anonymous use stores equivalent lightweight records locally.
 - Browser-to-cloud migration/merge, account email-confirmation end-to-end testing, and real-user RLS write verification remain pending.
+
+
+## Learning dashboard and mistake review
+- `dashboard.html` summarizes answer attempts, objective-question accuracy, recorded study duration, unresolved mistakes, chapter progress, and recent sessions.
+- `mistakes.html` lists unresolved/resolved mistakes and lets the learner change resolution status.
+- Both pages read authenticated records from Supabase; signed-out use reads local browser records only. There is not yet an automatic merge between local and cloud histories.
+- Dashboard accuracy excludes essay responses and any attempt whose correctness is null.

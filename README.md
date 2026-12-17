@@ -67,3 +67,5 @@ Official basis: Ministry of Examination syllabus and past-exam platform; Ministr
 - `docs/PAST_EXAM_INVENTORY.md` records the verified inventory of the eight uploaded 112/113 subject PDFs: 16 essay prompts and 320 multiple-choice questions in total.
 - This is an inventory and verification checkpoint only. It does not claim that all 320 questions have been transcribed or that official answer keys have been verified.
 - Official answer verification, full question transcription, figure preservation, and syllabus-section mapping remain in progress.
+
+- `data/official-essay-index.json` now contains the 16 essay prompts transcribed from the first pages of all eight uploaded 112/113 papers. The 113 alarm/evacuation essay includes a figure dependency flag; answer keys and model answers are intentionally not fabricated and remain pending verification.

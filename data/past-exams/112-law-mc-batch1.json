@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17-batch1",
+  "version": "2026-12-17-batch2",
   "policy": "官方歷屆試題依使用者上傳原卷轉錄。未經官方答案核對者 answer 保持 null；不得以推測補答。題目轉錄不等於答案驗證。",
   "items": [
     {
@@ -388,6 +388,230 @@
         "file": "112消防法規概要.pdf",
         "pdf_page": 3,
         "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-018",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 18,
+      "question": "依各類場所消防安全設備設置標準之規定，下列何類場所非屬應設置一一九火災通報裝置之場所？",
+      "options": [
+        "榮譽國民之家",
+        "身心障礙者就業服務機構",
+        "療養院",
+        "養護型老人福利機構"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 4,
+        "printed_page": "6-4",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-019",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 19,
+      "question": "依各類場所消防安全設備設置標準之規定，各類場所於增建、改建或變更用途時，下列何項消防安全設備適用增建、改建或變更用途前之標準？",
+      "options": [
+        "火警自動警報設備",
+        "緊急廣播設備",
+        "瓦斯漏氣火警自動警報設備",
+        "避難器具"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 4,
+        "printed_page": "6-4",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-020",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 20,
+      "question": "依各類場所消防安全設備設置標準之規定，有關避難器具之敘述，下列何者正確？",
+      "options": [
+        "建築物十一層應選設救助袋當避難器具",
+        "緩降機的開口面積應高80公分以上、寬50公分以上或高100公分以上、寬45公分以上",
+        "緩降機操作面積應為0.5平方公尺以上，但邊長應為75公分以上",
+        "緩降機下降空間應以器具中心半徑0.45公尺圓柱形範圍內"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 4,
+        "printed_page": "6-4",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-021",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 21,
+      "question": "依各類場所消防安全設備設置標準，滅火設備之室內消防栓設備、室外消防栓設備、泡沫滅火設備，及防火牆及防火水幕設置基準之防火水幕設備之水源容量規定，下列敘述何者錯誤？",
+      "options": [
+        "二支室內消防栓至少放水20分鐘，顯著滅火困難場所五支室內消防栓繼續放水30分鐘之水量",
+        "二具室外消防栓放水至少30分鐘",
+        "防火水幕設備之水源容量在儲槽容量未達1萬公秉者，不得小於防護該儲槽連續放水120分鐘之水量",
+        "泡沫滅火設備之最大一個泡沫放射區域，能繼續放射30分鐘以上"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 4,
+        "printed_page": "6-4",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-022",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 22,
+      "question": "依各類場所消防安全設備設置標準應設置排煙設備之規定，下列敘述何者錯誤？",
+      "options": [
+        "供甲類場所及地下建築物所列場所使用，樓地板面積合計在500平方公尺以上",
+        "樓地板面積在100平方公尺以上之居室，其天花板下方80公分範圍內之有效通風面積未達該居室樓地板面積百分之二者",
+        "應設排煙設備之地下建築物，其地下通道每500平方公尺應以防煙壁區劃",
+        "樓地板面積在1000平方公尺以上之無開口樓層"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 4,
+        "printed_page": "6-4",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-023",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 23,
+      "question": "室外儲槽儲存閃火點在攝氏70度以下的第四類公共危險物品之顯著滅火困難場所，其依規定設置之冷卻撒水設備，下列敘述何者正確？",
+      "options": [
+        "撒水噴孔符合CNS12854之規定，孔徑在3毫米以上",
+        "撒水量按槽壁總防護面積每平方公尺每分鐘5公升以上計算之",
+        "水源容量在加壓送水裝置連續撒水30分鐘之水量以上",
+        "加壓送水裝置啟動後5分鐘以內，能有效撒水，且加壓送水裝置距撒水區域在500公尺以下"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 4,
+        "printed_page": "6-4",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-024",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 24,
+      "question": "某一消防設備士受託辦理一家辦公大樓消防安全設備檢修，該大樓依規定設置之全部緩降機經消防設備士執行下降檢查，測量每具緩降機之下降距離及下降時間，經計算出之平均下降速度全部符合規定，其緩降機之下降距離及下降時間，下列敘述何者正確？",
+      "options": [
+        "下降距離12公尺，下降時間11秒",
+        "下降距離18公尺，下降時間17秒",
+        "下降距離21公尺，下降時間24秒",
+        "下降距離24公尺，下降時間31秒"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 4,
+        "printed_page": "6-4",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-025",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 25,
+      "question": "依各類場所消防安全設備設置標準之規定，應設置火警自動警報設備之場所及設備裝置，下列敘述何者錯誤？",
+      "options": [
+        "六層以上十層以下之建築物任何一層樓地板面積在500平方公尺以上者",
+        "應設火警自動警報設備之建築物，應劃定火警分區，每一分區之任一邊長在50公尺以下。但裝設光電式分離型探測器時，其邊長得在100公尺以下",
+        "P型受信總機之探測器回路電阻，在50 Ω以下",
+        "差動式局限型探測器可以裝在高度4公尺以上未達8公尺之場所"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 4,
+        "printed_page": "6-4",
         "exam_code": "40220"
       },
       "transcription_status": "transcribed_from_uploaded_pdf",

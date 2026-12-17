@@ -61,3 +61,9 @@ Official basis: Ministry of Examination syllabus and past-exam platform; Ministr
 - `mistakes.html` lists unresolved/resolved mistakes and lets the learner change resolution status.
 - Both pages read authenticated records from Supabase; signed-out use reads local browser records only. There is not yet an automatic merge between local and cloud histories.
 - Dashboard accuracy excludes essay responses and any attempt whose correctness is null.
+
+
+## 112–113 年官方試題盤點
+- `docs/PAST_EXAM_INVENTORY.md` records the verified inventory of the eight uploaded 112/113 subject PDFs: 16 essay prompts and 320 multiple-choice questions in total.
+- This is an inventory and verification checkpoint only. It does not claim that all 320 questions have been transcribed or that official answer keys have been verified.
+- Official answer verification, full question transcription, figure preservation, and syllabus-section mapping remain in progress.

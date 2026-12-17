@@ -1,0 +1,398 @@
+{
+  "version": "2026-12-17-batch1",
+  "policy": "官方歷屆試題依使用者上傳原卷轉錄。未經官方答案核對者 answer 保持 null；不得以推測補答。題目轉錄不等於答案驗證。",
+  "items": [
+    {
+      "id": "112-law-004",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 4,
+      "question": "水霧滅火設備之放射區域在二區域以上時，其水源容量應保持 X 立方公尺以上；消防幫浦每分鐘出水量應為 Y 公升以上，下列敘述何者正確？",
+      "options": [
+        "X=20；Y=2500",
+        "X=40；Y=2000",
+        "X=20；Y=1500",
+        "X=40；Y=1200"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 2,
+        "printed_page": "6-2",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-005",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 5,
+      "question": "依消防法之規定，下列敘述何者正確？",
+      "options": [
+        "各類場所所在之建築物整棟已無使用之情形，該場所之管理權人報請場所所在地主管機關備查後至該建築物恢復使用前，得免定期辦理消防安全設備檢修及檢修結果申報",
+        "供公眾使用建築物之消防安全設備圖說，應由直轄市、縣（市）消防機關於主管建築機關許可開工後，審查完成",
+        "內政部許可之消防安全設備檢修專業機構違反消防安全設備檢修專業機構管理辦法中有關執行業務之規範、消防設備師（士）之僱用、異動、訓練、業務相關文件之備置、保存年限、各類書表陳報之規定者，處新臺幣3萬元以上15萬元以下罰鍰，並通知限期改善；屆期未改善者，得按次處罰，並得予以1個月以上1年以下之停業處分或廢止其許可",
+        "依各類場所消防安全設備設置標準檢討無須設置火警自動警報設備之幼兒園，未依規定設置及維護住宅用火災警報器者，經通知限期改善，逾期不改善或複查不合規定者，處其管理權人新臺幣6千元以上3萬元以下罰鍰；經處罰鍰後仍不改善者，得連續處罰，並得予以30日以下之停業或停止其使用之處分"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 2,
+        "printed_page": "6-2",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-006",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 6,
+      "question": "依消防法及消防法施行細則之規定，下列那一個建築物或場所，遇有增建、改建、修建、室內裝修施工時，應另定施工中消防防護計畫，以監督施工單位用火、用電情形？",
+      "options": [
+        "地面樓層達16層且管理權有分屬的集合住宅",
+        "收容人數達35人之幼兒園",
+        "收容人數達25人之視障按摩場所",
+        "總樓地板面積在300平方公尺以上的撞球場"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 2,
+        "printed_page": "6-2",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-007",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 7,
+      "question": "下列何者並非內政部依消防法第12條之規定公告應實施認可之消防機具、器材及設備，非經內政部所登錄機構之認可，並附加認可標示者，不得銷售、陳列或設置使用？",
+      "options": [
+        "緊急廣播設備用揚聲器",
+        "泡沫噴頭",
+        "瓦斯漏氣檢知器",
+        "一齊開放閥"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 2,
+        "printed_page": "6-2",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-008",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 8,
+      "question": "依消防設備師及消防設備士管理辦法之規定，下列敘述何者正確？",
+      "options": [
+        "直轄市、縣（市）之消防設備士達20人以上者，得組織直轄市、縣（市）消防設備士公會",
+        "依法取得消防安全設備裝置檢修暫行執業證書者，準用消防設備師及消防設備士管理辦法全部規定",
+        "消防設備士自取得證書日起每3年應接受講習一次或取得累計積分達150分以上之訓練證明文件",
+        "消防設備士執行業務，應備業務登記簿且保存5年以上，以書面簿冊形式或電子檔案方式，記載委託人姓名或名稱、住所、委託事項及辦理情形之詳細紀錄，並應妥善保存，以備各級消防機關之查核"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 2,
+        "printed_page": "6-2",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-009",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 9,
+      "question": "依消防安全設備檢修專業機構管理辦法之規定，下列敘述何者正確？",
+      "options": [
+        "依商業登記法取得商業登記證明文件者，得申請消防安全設備檢修專業機構",
+        "經內政部依消防法第38條第4項之規定廢止許可者，自廢止許可次日起，3年內不得重新申請",
+        "消防安全設備檢修專業機構於證書有效期間內，其消防設備師或消防設備士有僱用、解聘、資遣、離職、退休、死亡或其他異動情事者，應於事實發生之日起30日內，檢具相關文件，報請內政部備查",
+        "消防安全設備檢修專業機構所屬消防設備師或消防設備士於證書有效期間內有檢修不實經裁罰達5件以上，除不予許可其延展外，並於6個月內不得重新申請"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 2,
+        "printed_page": "6-2",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-010",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 10,
+      "question": "某一亞硝酸鹽類之製造場所設有符合規定之擋牆防護，依公共危險物品及可燃性高壓氣體製造儲存處理場所設置標準暨安全管理辦法之規定，其外牆或相當於該外牆之設施外側，與廠區外鄰近之圖書館的安全距離至少應為多少公尺以上？",
+      "options": [
+        "15",
+        "25",
+        "30",
+        "50"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 3,
+        "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-011",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 11,
+      "question": "依公共危險物品及可燃性高壓氣體製造儲存處理場所設置標準暨安全管理辦法之規定，針對瓦斯行設置容器保管室相關安全規範，下列敘述何者正確？",
+      "options": [
+        "屋頂應以輕質金屬板或其他輕質耐燃材料覆蓋，並距離地面2公尺以上",
+        "外牆與第一類保護物及第二類保護物之安全距離在8公尺以上。但其外牆牆壁以厚度10公分以上鋼筋混凝土造或具有同等以上強度構築防爆牆者，其安全距離得縮減為1公尺",
+        "出入口應設置1小時以上防火時效之防火門",
+        "應設置氣體漏氣自動警報設備"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 3,
+        "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-012",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 12,
+      "question": "依公共危險物品及可燃性高壓氣體製造儲存處理場所設置標準暨安全管理辦法之規定，某一液化石油氣儲存場所之面積120平方公尺，最多可提供多少家液化石油氣販賣場所（瓦斯行）使用？",
+      "options": [
+        "12",
+        "16",
+        "18",
+        "20"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 3,
+        "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-013",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 13,
+      "question": "依公共危險物品及可燃性高壓氣體製造儲存處理場所設置標準暨安全管理辦法之規定，室內儲存場所儲存六類公共危險物品之數量，未達管制量50倍，且高度在6公尺以下者，其位置、構造及設備等規定，下列敘述何者正確？",
+      "options": [
+        "儲存倉庫之窗戶及出入口應設置30分鐘以上防火時效之防火門窗",
+        "儲存倉庫應有充分採光、照明及通風設備。儲存閃火點未達攝氏70度之六類公共危險物品，有積存可燃性蒸氣之虞者，應設置將蒸氣有效排至屋簷以上或室外距地面3公尺以上高處之設備",
+        "達管制量20倍以上未達50倍者，儲存倉庫周圍保留空地寬度應在1公尺以上",
+        "儲存倉庫樓地板面積，不得超過150平方公尺"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 3,
+        "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-014",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 14,
+      "question": "某一室外儲槽容量為30公秉，其儲存閃火點在攝氏21度以上未達70度之六類公共危險物品，依公共危險物品及可燃性高壓氣體製造儲存處理場所設置標準暨安全管理辦法之規定，該儲槽之周圍保留空地至少應為多少公尺以上？",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "10"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 3,
+        "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-015",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 15,
+      "question": "依防火牆及防火水幕設置基準之規定，下列敘述何者正確？",
+      "options": [
+        "防火水幕之防護高度在15公尺時，其每公尺水幕長度放水量應在每分鐘100公升以上",
+        "儲存閃火點攝氏37度且容量1.5萬公秉之公共危險物品室外儲槽，其防火水幕設備之水源容量不得小於防護該儲槽連續放水4小時之水量",
+        "儲存閃火點攝氏70度且容量3.5萬公秉之公共危險物品室外儲槽，其使用之消防用緊急發電機設備供電容量時間應達3小時",
+        "儲存容量2萬公秉且閃火點攝氏60度之公共危險物品室外儲槽，其假想火面高度為將儲槽水平剖面最大直徑乘以2"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 3,
+        "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-016",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 16,
+      "question": "依可燃性高壓氣體儲存場所防爆牆設置基準之規定，防爆牆應設置於堅固基礎上，其強度應能承受可能預料之氣體爆炸衝擊，下列何者非屬防爆牆種類？",
+      "options": [
+        "鋼筋混凝土製",
+        "防爆土堤製",
+        "混凝土空心磚製",
+        "鋼板製"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 3,
+        "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "112-law-017",
+      "year": 112,
+      "subject": "law",
+      "type": "multiple_choice",
+      "origin": "official_past_exam",
+      "question_no": 17,
+      "question": "依各類場所消防安全設備設置標準之規定，不適用偵煙式或熱煙複合式局限型探測器之處所得選設探測器的種類，下列敘述何者正確？",
+      "options": [
+        "消毒室得選設差動式局限型1種、補償式局限型2種、定溫式特種、火焰式",
+        "污水處理場得選設差動式局限型1種、差動式分布型1種、補償式局限型2種、定溫式1種",
+        "停車場得選設差動式局限型1種、補償式局限型2種、定溫式特種、定溫式1種",
+        "熔接作業場所得選設差動式局限型1種、補償式局限型1種、定溫式特種、定溫式1種"
+      ],
+      "answer": null,
+      "answer_status": "pending_official_key",
+      "explanation": null,
+      "section_key": null,
+      "source": {
+        "file": "112消防法規概要.pdf",
+        "pdf_page": 3,
+        "printed_page": "6-3",
+        "exam_code": "40220"
+      },
+      "transcription_status": "transcribed_from_uploaded_pdf",
+      "law_version": "exam_year_112_pending_historical_version_check",
+      "verified_at": "2026-12-17"
+    }
+  ]
+}
